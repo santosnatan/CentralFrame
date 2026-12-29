@@ -18,11 +18,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - Botão "Procurar atualização" na Central
 - O painel por cima do jogo funciona com o Warframe em português ou inglês
 
-**Versão 1, 29/12/2026**
-
-- Botão "Procurar atualização" na Central
-- O painel por cima do jogo funciona com o Warframe em português ou inglês
-
 ---
 
 Projeto de fã, sem ligação com a Digital Extremes. O painel por cima do jogo é opcional: pelas regras da Digital Extremes, programas externos são por conta e risco de quem usa.
