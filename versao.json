@@ -1,0 +1,23 @@
+{
+    "Versao":  2,
+    "Data":  "2026-12-29",
+    "Sha256":  "75CEA54E4CA289FFCE39B1380943A2DC34E59A2CB8ECF8D29650568BBB78BDB3",
+    "Historico":  [
+                      {
+                          "Versao":  2,
+                          "Data":  "2026-12-29",
+                          "Novidades":  [
+                                            "Botão \"Procurar atualização\" na Central",
+                                            "O painel por cima do jogo funciona com o Warframe em português ou inglês"
+                                        ]
+                      },
+                      {
+                          "Versao":  1,
+                          "Data":  "2026-12-29",
+                          "Novidades":  [
+                                            "Botão \"Procurar atualização\" na Central",
+                                            "O painel por cima do jogo funciona com o Warframe em português ou inglês"
+                                        ]
+                      }
+                  ]
+}
