@@ -1,8 +1,18 @@
 {
-    "Versao":  4,
+    "Versao":  5,
     "Data":  "2026-12-30",
-    "Sha256":  "1E34EA8995ECB686B78F4C27099586E7EB72E28D30D69DC4F2B585D241BF468B",
+    "Sha256":  "CEEDF60A351513EFE62A5604F975B7E60C8BF59283AA9E737919C7546B650B0E",
     "Historico":  [
+                      {
+                          "Versao":  5,
+                          "Data":  "2026-12-30",
+                          "Novidades":  [
+                                            "No KIM, o painel compara melhor as respostas: quando a química empata, ele olha a reação da pessoa e o que cada resposta abre depois",
+                                            "Quando as respostas dão no mesmo, o painel agora diz isso, e aparecem bem menos telas de dúvida",
+                                            "O presente do KIM passa a ser anotado pelo recibo que aparece logo depois do envio",
+                                            "Em Como conseguir, os Companions ficam logo depois de Melee"
+                                        ]
+                      },
                       {
                           "Versao":  4,
                           "Data":  "2026-12-30",

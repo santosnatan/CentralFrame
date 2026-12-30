@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 4](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/4.zip)
+## [Baixar a versão 5](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/5.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,13 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 5, 30/12/2026**
+
+- No KIM, o painel compara melhor as respostas: quando a química empata, ele olha a reação da pessoa e o que cada resposta abre depois
+- Quando as respostas dão no mesmo, o painel agora diz isso, e aparecem bem menos telas de dúvida
+- O presente do KIM passa a ser anotado pelo recibo que aparece logo depois do envio
+- Em Como conseguir, os Companions ficam logo depois de Melee
 
 **Versão 4, 30/12/2026**
 
