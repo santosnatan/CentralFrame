@@ -1,8 +1,20 @@
 {
-    "Versao":  3,
-    "Data":  "2026-12-29",
-    "Sha256":  "58743A41D1DAA91DA0DC9DB0E5A46FA7635AE3DB1B7EFB3871A029771BF784E1",
+    "Versao":  4,
+    "Data":  "2026-12-30",
+    "Sha256":  "1E34EA8995ECB686B78F4C27099586E7EB72E28D30D69DC4F2B585D241BF468B",
     "Historico":  [
+                      {
+                          "Versao":  4,
+                          "Data":  "2026-12-30",
+                          "Novidades":  [
+                                            "Desenho novo na janela inteira. O menu foi para o alto, com cinco seções: Hoje, Builds, Coleção, Semana e Protoframes.",
+                                            "Hoje: mostra quanto falta para o dia e a semana virarem, e um quadrado para cada vez que a atividade pede.",
+                                            "Builds: tabela com a capacidade e os números de cada build, e uma página para cada uma.",
+                                            "Protoframes: uma pessoa por vez, com retrato, rank, próximo passo e presentes.",
+                                            "O botão \"Painel desligado\", no alto à direita, liga o painel e mostra os atalhos. O da paleta tem o visual, o idioma dos nomes e \"Procurar atualização\".",
+                                            "Visual novo: Grand Chase."
+                                        ]
+                      },
                       {
                           "Versao":  3,
                           "Data":  "2026-12-29",
