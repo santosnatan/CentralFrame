@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 8](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/8.zip)
+## [Baixar a versão 9](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/9.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,13 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 9, 31/12/2026**
+
+- Novo "Subir meu rank", no Mastery Rank: escolha o rank que quer alcançar e veja a melhor rota, o que upar junto e o melhor lugar para upar cada tipo de item.
+- Como conseguir mostra a dificuldade de cada item, com o motivo, e vai do mais fácil ao mais demorado.
+- A busca de mods acha também pelo Warframe, arma ou companion: "Ivara" mostra os augments dela.
+- Se algo falhar em um clique, a Central avisa e continua aberta.
 
 **Versão 8, 30/12/2026**
 
@@ -40,15 +47,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - Quando as respostas dão no mesmo, o painel agora diz isso, e aparecem bem menos telas de dúvida
 - O presente do KIM passa a ser anotado pelo recibo que aparece logo depois do envio
 - Em Como conseguir, os Companions ficam logo depois de Melee
-
-**Versão 4, 30/12/2026**
-
-- Desenho novo na janela inteira. O menu foi para o alto, com cinco seções: Hoje, Builds, Coleção, Semana e Protoframes.
-- Hoje: mostra quanto falta para o dia e a semana virarem, e um quadrado para cada vez que a atividade pede.
-- Builds: tabela com a capacidade e os números de cada build, e uma página para cada uma.
-- Protoframes: uma pessoa por vez, com retrato, rank, próximo passo e presentes.
-- O botão "Painel desligado", no alto à direita, liga o painel e mostra os atalhos. O da paleta tem o visual, o idioma dos nomes e "Procurar atualização".
-- Visual novo: Grand Chase.
 
 ---
 

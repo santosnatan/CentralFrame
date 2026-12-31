@@ -1,8 +1,18 @@
 {
-    "Versao":  8,
-    "Data":  "2026-12-30",
-    "Sha256":  "9FFBAC141B64D58A3A9459AAB38CA5D8A12F103126BC8E81E00AC5DDACF8BB6B",
+    "Versao":  9,
+    "Data":  "2026-12-31",
+    "Sha256":  "D63D7D441D3C7DD9D676288191974F3B3E1F9735268CE3FAEBE7CFB11A3BADB8",
     "Historico":  [
+                      {
+                          "Versao":  9,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Novo \"Subir meu rank\", no Mastery Rank: escolha o rank que quer alcançar e veja a melhor rota, o que upar junto e o melhor lugar para upar cada tipo de item.",
+                                            "Como conseguir mostra a dificuldade de cada item, com o motivo, e vai do mais fácil ao mais demorado.",
+                                            "A busca de mods acha também pelo Warframe, arma ou companion: \"Ivara\" mostra os augments dela.",
+                                            "Se algo falhar em um clique, a Central avisa e continua aberta."
+                                        ]
+                      },
                       {
                           "Versao":  8,
                           "Data":  "2026-12-30",
