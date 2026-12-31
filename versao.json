@@ -1,8 +1,17 @@
 {
-    "Versao":  5,
+    "Versao":  6,
     "Data":  "2026-12-30",
-    "Sha256":  "CEEDF60A351513EFE62A5604F975B7E60C8BF59283AA9E737919C7546B650B0E",
+    "Sha256":  "0814C5775ED7BD45D9BFD36958E42F96A1AD490D0864223B96DBB68ED22BEB38",
     "Historico":  [
+                      {
+                          "Versao":  6,
+                          "Data":  "2026-12-30",
+                          "Novidades":  [
+                                            "No KIM, o painel agora sempre indica uma resposta. Quando outras empatam com ela, ele avisa que também servem",
+                                            "Lettie e Eleanor: nos empates, a indicada é a que tem a melhor reação delas",
+                                            "O presente do KIM é anotado com o item certo, pelo preço que aparece no recibo"
+                                        ]
+                      },
                       {
                           "Versao":  5,
                           "Data":  "2026-12-30",
