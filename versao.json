@@ -1,8 +1,19 @@
 {
-    "Versao":  13,
+    "Versao":  14,
     "Data":  "2026-12-31",
-    "Sha256":  "39F0B932BDB61E22A3DEDFFC76CDEDAF9CCFE66B47D7F8E970D745E0256CF2BC",
+    "Sha256":  "EC9017B9F9BAD7DA9EBA0666079C52DB85432D20A003948096663F4BF9B82970",
     "Historico":  [
+                      {
+                          "Versao":  14,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Guia Foundry, em Coleção: escolha vários itens e veja a soma do que vai gastar, o que já tem, o que falta e onde farmar",
+                                            "\"Pus na Foundry\" desconta os materiais do que você tem, e dá para desfazer",
+                                            "No detalhe de um item, \"Já tenho peças\" marca o que você já tem sem procurar cada peça",
+                                            "Em \"Ver vendedores\", \"+ Mais vendedores\" mostra os próximos, no conjunto e em cada peça",
+                                            "Marcar uma peça não volta mais o detalhe para o alto"
+                                        ]
+                      },
                       {
                           "Versao":  13,
                           "Data":  "2026-12-31",
