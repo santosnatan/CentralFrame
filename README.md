@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 9](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/9.zip)
+## [Baixar a versão 10](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/10.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,13 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 10, 31/12/2026**
+
+- Quadro de missões: em Hoje, na guia Esta sessão, clique em "Ligar quadro" para ver por cima do jogo o que cada missão rendeu, com itens, quantidades, tempo e ranks
+- O quadro avisa quando terminou de ler a tela final, soma a sessão e mostra a média por missão e por hora
+- Os itens ganhos entram sozinhos na sua Coleção, e recursos com quantidade já registrada são atualizados
+- O quadro só olha a imagem da tela, não guarda prints e começa desligado. Ctrl+F11 esconde e mostra. Conferido com o jogo em inglês; em português, ainda não
 
 **Versão 9, 31/12/2026**
 
@@ -40,13 +47,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - No KIM, o painel agora sempre indica uma resposta. Quando outras empatam com ela, ele avisa que também servem
 - Lettie e Eleanor: nos empates, a indicada é a que tem a melhor reação delas
 - O presente do KIM é anotado com o item certo, pelo preço que aparece no recibo
-
-**Versão 5, 30/12/2026**
-
-- No KIM, o painel compara melhor as respostas: quando a química empata, ele olha a reação da pessoa e o que cada resposta abre depois
-- Quando as respostas dão no mesmo, o painel agora diz isso, e aparecem bem menos telas de dúvida
-- O presente do KIM passa a ser anotado pelo recibo que aparece logo depois do envio
-- Em Como conseguir, os Companions ficam logo depois de Melee
 
 ---
 

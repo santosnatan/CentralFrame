@@ -1,8 +1,18 @@
 {
-    "Versao":  9,
+    "Versao":  10,
     "Data":  "2026-12-31",
-    "Sha256":  "D63D7D441D3C7DD9D676288191974F3B3E1F9735268CE3FAEBE7CFB11A3BADB8",
+    "Sha256":  "555E097C86F0EEA6181DD550CC05B9198C718B0D2E0B83B0EA751A0C979ADDC3",
     "Historico":  [
+                      {
+                          "Versao":  10,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Quadro de missões: em Hoje, na guia Esta sessão, clique em \"Ligar quadro\" para ver por cima do jogo o que cada missão rendeu, com itens, quantidades, tempo e ranks",
+                                            "O quadro avisa quando terminou de ler a tela final, soma a sessão e mostra a média por missão e por hora",
+                                            "Os itens ganhos entram sozinhos na sua Coleção, e recursos com quantidade já registrada são atualizados",
+                                            "O quadro só olha a imagem da tela, não guarda prints e começa desligado. Ctrl+F11 esconde e mostra. Conferido com o jogo em inglês; em português, ainda não"
+                                        ]
+                      },
                       {
                           "Versao":  9,
                           "Data":  "2026-12-31",
