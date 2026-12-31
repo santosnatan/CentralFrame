@@ -1,8 +1,16 @@
 {
-    "Versao":  10,
+    "Versao":  11,
     "Data":  "2026-12-31",
-    "Sha256":  "555E097C86F0EEA6181DD550CC05B9198C718B0D2E0B83B0EA751A0C979ADDC3",
+    "Sha256":  "89190A9917B7623817743AABD25E599AAF73FB13679DAD97F658DF1FB6FA5719",
     "Historico":  [
+                      {
+                          "Versao":  11,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Quadro de missões: Bits e Credits agora contam como a mesma moeda, em uma conta só. O nome segue o lugar: Bits nas missões de Tau, Credits nas outras",
+                                            "O que você ganha em Tau também soma no seu saldo de Credits, em Recursos"
+                                        ]
+                      },
                       {
                           "Versao":  10,
                           "Data":  "2026-12-31",

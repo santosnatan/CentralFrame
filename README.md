@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 10](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/10.zip)
+## [Baixar a versão 11](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/11.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,11 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 11, 31/12/2026**
+
+- Quadro de missões: Bits e Credits agora contam como a mesma moeda, em uma conta só. O nome segue o lugar: Bits nas missões de Tau, Credits nas outras
+- O que você ganha em Tau também soma no seu saldo de Credits, em Recursos
 
 **Versão 10, 31/12/2026**
 
@@ -41,12 +46,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - KIM: a tela de histórico não é mais confundida com respostas
 - Como conseguir: corrigida a origem da Jade e de outros itens que mandavam vencer uma Sister of Parvos ou um Kuva Lich sem precisar
 - O Ordis que troca Vestigial Motes agora aparece no lugar certo, o Drifter's Camp
-
-**Versão 6, 30/12/2026**
-
-- No KIM, o painel agora sempre indica uma resposta. Quando outras empatam com ela, ele avisa que também servem
-- Lettie e Eleanor: nos empates, a indicada é a que tem a melhor reação delas
-- O presente do KIM é anotado com o item certo, pelo preço que aparece no recibo
 
 ---
 
