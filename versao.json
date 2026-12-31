@@ -1,8 +1,18 @@
 {
-    "Versao":  7,
+    "Versao":  8,
     "Data":  "2026-12-30",
-    "Sha256":  "0E40D48D856A6D7BE4005A9B17934B8E06073B8738365438F08010DF7A3CEF94",
+    "Sha256":  "9FFBAC141B64D58A3A9459AAB38CA5D8A12F103126BC8E81E00AC5DDACF8BB6B",
     "Historico":  [
+                      {
+                          "Versao":  8,
+                          "Data":  "2026-12-30",
+                          "Novidades":  [
+                                            "Recursos: Forma, Umbra Forma, Omni Forma, Stance Forma e Forma Bundle agora mostram como conseguir cada uma, com as chances e os materiais",
+                                            "A Forma e a Umbra Forma mostram o dia em que voltam à loja do Teshin",
+                                            "A Stance Forma avisa em quais armas ela não muda nada",
+                                            "Lojas da semana: mais jeitos de conseguir as Formas"
+                                        ]
+                      },
                       {
                           "Versao":  7,
                           "Data":  "2026-12-30",

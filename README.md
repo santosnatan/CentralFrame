@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 7](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/7.zip)
+## [Baixar a versão 8](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/8.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,13 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 8, 30/12/2026**
+
+- Recursos: Forma, Umbra Forma, Omni Forma, Stance Forma e Forma Bundle agora mostram como conseguir cada uma, com as chances e os materiais
+- A Forma e a Umbra Forma mostram o dia em que voltam à loja do Teshin
+- A Stance Forma avisa em quais armas ela não muda nada
+- Lojas da semana: mais jeitos de conseguir as Formas
 
 **Versão 7, 30/12/2026**
 
@@ -42,11 +49,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - Protoframes: uma pessoa por vez, com retrato, rank, próximo passo e presentes.
 - O botão "Painel desligado", no alto à direita, liga o painel e mostra os atalhos. O da paleta tem o visual, o idioma dos nomes e "Procurar atualização".
 - Visual novo: Grand Chase.
-
-**Versão 3, 29/12/2026**
-
-- Cinco visuais para a Central: Padrão, Lotus, Arsenal, Orokin (claro) e Höllvania. Escolha embaixo do menu, em "Visual"
-- Nas builds, o nome da Forma que falta aparece inteiro
 
 ---
 
