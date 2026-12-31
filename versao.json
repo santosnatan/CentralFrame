@@ -1,8 +1,16 @@
 {
-    "Versao":  11,
+    "Versao":  12,
     "Data":  "2026-12-31",
-    "Sha256":  "89190A9917B7623817743AABD25E599AAF73FB13679DAD97F658DF1FB6FA5719",
+    "Sha256":  "33E8EED1C84DF18DD29A8EBE0B1529A4D46377CA86B310EE5880F56CF3F3DCCD",
     "Historico":  [
+                      {
+                          "Versao":  12,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Quadro de missões: avisos do jogo que aparecem por cima da lista não viram mais itens",
+                                            "Missão abandonada ou perdida sem ganhos não é mais anotada, e missão perdida não entra na média de tempo"
+                                        ]
+                      },
                       {
                           "Versao":  11,
                           "Data":  "2026-12-31",
