@@ -1,8 +1,16 @@
 {
-    "Versao":  12,
+    "Versao":  13,
     "Data":  "2026-12-31",
-    "Sha256":  "33E8EED1C84DF18DD29A8EBE0B1529A4D46377CA86B310EE5880F56CF3F3DCCD",
+    "Sha256":  "39F0B932BDB61E22A3DEDFFC76CDEDAF9CCFE66B47D7F8E970D745E0256CF2BC",
     "Historico":  [
+                      {
+                          "Versao":  13,
+                          "Data":  "2026-12-31",
+                          "Novidades":  [
+                                            "Quadro de missões: o aviso de quest nova por cima da lista não vira mais item. O quadro pede para esperar o aviso sair e então lê o que estava embaixo",
+                                            "Se o texto de outro aviso for anotado por engano, ele sai sozinho quando o item real aparece"
+                                        ]
+                      },
                       {
                           "Versao":  12,
                           "Data":  "2026-12-31",

@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 12](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/12.zip)
+## [Baixar a versão 13](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/13.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,11 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 13, 31/12/2026**
+
+- Quadro de missões: o aviso de quest nova por cima da lista não vira mais item. O quadro pede para esperar o aviso sair e então lê o que estava embaixo
+- Se o texto de outro aviso for anotado por engano, ele sai sozinho quando o item real aparece
 
 **Versão 12, 31/12/2026**
 
@@ -36,13 +41,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 - Como conseguir mostra a dificuldade de cada item, com o motivo, e vai do mais fácil ao mais demorado.
 - A busca de mods acha também pelo Warframe, arma ou companion: "Ivara" mostra os augments dela.
 - Se algo falhar em um clique, a Central avisa e continua aberta.
-
-**Versão 8, 30/12/2026**
-
-- Recursos: Forma, Umbra Forma, Omni Forma, Stance Forma e Forma Bundle agora mostram como conseguir cada uma, com as chances e os materiais
-- A Forma e a Umbra Forma mostram o dia em que voltam à loja do Teshin
-- A Stance Forma avisa em quais armas ela não muda nada
-- Lojas da semana: mais jeitos de conseguir as Formas
 
 ---
 
