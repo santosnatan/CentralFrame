@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 6](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/6.zip)
+## [Baixar a versão 7](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/7.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,14 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 7, 30/12/2026**
+
+- Presentes do KIM: o painel reconhece o item pela foto do recibo. Antes, pelo preço, podia anotar o item errado
+- KIM: o painel entende respostas que são só carinhas ou uma letra, como "N" e "Y"
+- KIM: a tela de histórico não é mais confundida com respostas
+- Como conseguir: corrigida a origem da Jade e de outros itens que mandavam vencer uma Sister of Parvos ou um Kuva Lich sem precisar
+- O Ordis que troca Vestigial Motes agora aparece no lugar certo, o Drifter's Camp
 
 **Versão 6, 30/12/2026**
 
@@ -39,11 +47,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 
 - Cinco visuais para a Central: Padrão, Lotus, Arsenal, Orokin (claro) e Höllvania. Escolha embaixo do menu, em "Visual"
 - Nas builds, o nome da Forma que falta aparece inteiro
-
-**Versão 2, 29/12/2026**
-
-- Botão "Procurar atualização" na Central
-- O painel por cima do jogo funciona com o Warframe em português ou inglês
 
 ---
 

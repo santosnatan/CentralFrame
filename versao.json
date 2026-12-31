@@ -1,8 +1,19 @@
 {
-    "Versao":  6,
+    "Versao":  7,
     "Data":  "2026-12-30",
-    "Sha256":  "0814C5775ED7BD45D9BFD36958E42F96A1AD490D0864223B96DBB68ED22BEB38",
+    "Sha256":  "0E40D48D856A6D7BE4005A9B17934B8E06073B8738365438F08010DF7A3CEF94",
     "Historico":  [
+                      {
+                          "Versao":  7,
+                          "Data":  "2026-12-30",
+                          "Novidades":  [
+                                            "Presentes do KIM: o painel reconhece o item pela foto do recibo. Antes, pelo preço, podia anotar o item errado",
+                                            "KIM: o painel entende respostas que são só carinhas ou uma letra, como \"N\" e \"Y\"",
+                                            "KIM: a tela de histórico não é mais confundida com respostas",
+                                            "Como conseguir: corrigida a origem da Jade e de outros itens que mandavam vencer uma Sister of Parvos ou um Kuva Lich sem precisar",
+                                            "O Ordis que troca Vestigial Motes agora aparece no lugar certo, o Drifter\u0027s Camp"
+                                        ]
+                      },
                       {
                           "Versao":  6,
                           "Data":  "2026-12-30",
