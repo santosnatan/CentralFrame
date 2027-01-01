@@ -1,8 +1,21 @@
 {
-    "Versao":  14,
-    "Data":  "2026-12-31",
-    "Sha256":  "EC9017B9F9BAD7DA9EBA0666079C52DB85432D20A003948096663F4BF9B82970",
+    "Versao":  15,
+    "Data":  "2027-01-01",
+    "Sha256":  "1F335A36E9CC61C4BE6DC3BAFF47D4E23CB11DCA4816081B2711EB565E21E55C",
     "Historico":  [
+                      {
+                          "Versao":  15,
+                          "Data":  "2027-01-01",
+                          "Novidades":  [
+                                            "O painel agora lê a tela da Foundry no Ctrl+F10: anota o que está em construção, a hora em que fica pronto e desconta os materiais",
+                                            "Cada coisa conta como pronta sozinha quando chega a hora, sem precisar ler a tela de novo",
+                                            "Novo \"Ler prime parts\", na guia Foundry: registra as peças e os blueprints Prime da aba Prime Parts do Inventory, inclusive os de relíquias",
+                                            "Durante a leitura, um ✓ verde aparece em cada item que já foi lido",
+                                            "Quando um item entra na Foundry, o blueprint e as peças usadas saem do registro, e \"Desfazer\" devolve",
+                                            "Filtros mais organizados: Primária, Secundária e Melee ficam juntas em Armas, com um subfiltro",
+                                            "Ao atualizar, o painel antigo é trocado pelo novo sozinho"
+                                        ]
+                      },
                       {
                           "Versao":  14,
                           "Data":  "2026-12-31",

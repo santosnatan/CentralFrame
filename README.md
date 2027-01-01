@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 14](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/14.zip)
+## [Baixar a versão 15](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/15.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,16 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 15, 01/01/2027**
+
+- O painel agora lê a tela da Foundry no Ctrl+F10: anota o que está em construção, a hora em que fica pronto e desconta os materiais
+- Cada coisa conta como pronta sozinha quando chega a hora, sem precisar ler a tela de novo
+- Novo "Ler prime parts", na guia Foundry: registra as peças e os blueprints Prime da aba Prime Parts do Inventory, inclusive os de relíquias
+- Durante a leitura, um ✓ verde aparece em cada item que já foi lido
+- Quando um item entra na Foundry, o blueprint e as peças usadas saem do registro, e "Desfazer" devolve
+- Filtros mais organizados: Primária, Secundária e Melee ficam juntas em Armas, com um subfiltro
+- Ao atualizar, o painel antigo é trocado pelo novo sozinho
 
 **Versão 14, 31/12/2026**
 
@@ -35,13 +45,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 
 - Quadro de missões: Bits e Credits agora contam como a mesma moeda, em uma conta só. O nome segue o lugar: Bits nas missões de Tau, Credits nas outras
 - O que você ganha em Tau também soma no seu saldo de Credits, em Recursos
-
-**Versão 10, 31/12/2026**
-
-- Quadro de missões: em Hoje, na guia Esta sessão, clique em "Ligar quadro" para ver por cima do jogo o que cada missão rendeu, com itens, quantidades, tempo e ranks
-- O quadro avisa quando terminou de ler a tela final, soma a sessão e mostra a média por missão e por hora
-- Os itens ganhos entram sozinhos na sua Coleção, e recursos com quantidade já registrada são atualizados
-- O quadro só olha a imagem da tela, não guarda prints e começa desligado. Ctrl+F11 esconde e mostra. Conferido com o jogo em inglês; em português, ainda não
 
 ---
 
