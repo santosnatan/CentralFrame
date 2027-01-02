@@ -1,8 +1,17 @@
 {
-    "Versao":  15,
+    "Versao":  16,
     "Data":  "2027-01-01",
-    "Sha256":  "1F335A36E9CC61C4BE6DC3BAFF47D4E23CB11DCA4816081B2711EB565E21E55C",
+    "Sha256":  "53ECD6484A00AE093E022DB43308F37126B3933857BB4A6B475797CB7CD384B1",
     "Historico":  [
+                      {
+                          "Versao":  16,
+                          "Data":  "2027-01-01",
+                          "Novidades":  [
+                                            "O leitor de listas (Ctrl+F10) agora se desliga sozinho depois de 5 minutos sem ver uma lista, e avisa. Ligado, ele deixa parados o KIM, os preços e a conferência de builds",
+                                            "Com o jogo em segundo plano, esse tempo não conta",
+                                            "Corrigida uma falha na leitura das listas com algumas cores de tema"
+                                        ]
+                      },
                       {
                           "Versao":  15,
                           "Data":  "2027-01-01",

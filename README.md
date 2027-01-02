@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 15](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/15.zip)
+## [Baixar a versão 16](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/16.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,12 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 16, 01/01/2027**
+
+- O leitor de listas (Ctrl+F10) agora se desliga sozinho depois de 5 minutos sem ver uma lista, e avisa. Ligado, ele deixa parados o KIM, os preços e a conferência de builds
+- Com o jogo em segundo plano, esse tempo não conta
+- Corrigida uma falha na leitura das listas com algumas cores de tema
 
 **Versão 15, 01/01/2027**
 
@@ -40,11 +46,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 
 - Quadro de missões: avisos do jogo que aparecem por cima da lista não viram mais itens
 - Missão abandonada ou perdida sem ganhos não é mais anotada, e missão perdida não entra na média de tempo
-
-**Versão 11, 31/12/2026**
-
-- Quadro de missões: Bits e Credits agora contam como a mesma moeda, em uma conta só. O nome segue o lugar: Bits nas missões de Tau, Credits nas outras
-- O que você ganha em Tau também soma no seu saldo de Credits, em Recursos
 
 ---
 
