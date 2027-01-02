@@ -2,7 +2,7 @@
 
 Janela para acompanhar Warframe no Windows: builds, mods e arcanes, Mastery Rank, recursos, lojas da semana e protoframes. Em português.
 
-## [Baixar a versão 16](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/16.zip)
+## [Baixar a versão 17](https://raw.githubusercontent.com/santosnatan/CentralFrame/main/versoes/17.zip)
 
 1. Extraia o .zip em uma pasta sua.
 2. Abra `Abrir Central.vbs`. O `LEIA-ME.txt` explica o resto.
@@ -12,6 +12,14 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 **Para atualizar:** na Central, clique em "Procurar atualização". Seus dados ficam na pasta `contexto`, só no seu computador, e não são trocados.
 
 ## Novidades
+
+**Versão 17, 02/01/2027**
+
+- Como conseguir agora tem "Ver vendedores": compara o conjunto com as peças que faltam no warframe.market e copia o whisper pronto
+- Itens vendidos só em peças, como o Orvius, também entram na busca de vendedores
+- O Leitor reconhece o Inventory sozinho, mesmo sem abrir uma guia na Central antes
+- Corrigida a falha que fazia o Leitor parar sem avisar; agora, se algo der errado, ele avisa na tela
+- O Leitor confirma melhor as quantidades de um algarismo só e retoma a leitura se o painel reiniciar
 
 **Versão 16, 01/01/2027**
 
@@ -41,11 +49,6 @@ Precisa de Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 
 - Quadro de missões: o aviso de quest nova por cima da lista não vira mais item. O quadro pede para esperar o aviso sair e então lê o que estava embaixo
 - Se o texto de outro aviso for anotado por engano, ele sai sozinho quando o item real aparece
-
-**Versão 12, 31/12/2026**
-
-- Quadro de missões: avisos do jogo que aparecem por cima da lista não viram mais itens
-- Missão abandonada ou perdida sem ganhos não é mais anotada, e missão perdida não entra na média de tempo
 
 ---
 

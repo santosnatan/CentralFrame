@@ -1,8 +1,19 @@
 {
-    "Versao":  16,
-    "Data":  "2027-01-01",
-    "Sha256":  "53ECD6484A00AE093E022DB43308F37126B3933857BB4A6B475797CB7CD384B1",
+    "Versao":  17,
+    "Data":  "2027-01-02",
+    "Sha256":  "2CA0906E557220C3ADFD5B668D210BDEE4278FFEB70B2AC223D570BFBE85FD22",
     "Historico":  [
+                      {
+                          "Versao":  17,
+                          "Data":  "2027-01-02",
+                          "Novidades":  [
+                                            "Como conseguir agora tem \"Ver vendedores\": compara o conjunto com as peças que faltam no warframe.market e copia o whisper pronto",
+                                            "Itens vendidos só em peças, como o Orvius, também entram na busca de vendedores",
+                                            "O Leitor reconhece o Inventory sozinho, mesmo sem abrir uma guia na Central antes",
+                                            "Corrigida a falha que fazia o Leitor parar sem avisar; agora, se algo der errado, ele avisa na tela",
+                                            "O Leitor confirma melhor as quantidades de um algarismo só e retoma a leitura se o painel reiniciar"
+                                        ]
+                      },
                       {
                           "Versao":  16,
                           "Data":  "2027-01-01",
